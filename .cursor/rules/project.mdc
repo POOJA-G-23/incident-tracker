@@ -1,0 +1,7 @@
+---
+description: Project workflow and standards
+alwaysApply: true
+---
+
+Follow CLAUDE.md at the repo root: OpenSpec spec first, TDD (red, green, refactor), smallest change,
+`make check` before claiming done, Conventional Commits, strict TypeScript, Zod validation at boundaries.

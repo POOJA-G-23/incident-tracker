@@ -1,0 +1,40 @@
+{
+  "name": "incident-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A small MERN incident tracker for on-call teams",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces",
+    "test:watch": "npm run test:watch --workspace server",
+    "coverage": "npm run coverage --workspaces",
+    "lint": "eslint .",
+    "typecheck": "npm run typecheck --workspaces",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "audit": "npm audit --audit-level=high",
+    "build": "npm run build --workspaces",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run coverage && npm run build",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@eslint/js": "^9.39.5",
+    "concurrently": "^10.1.0",
+    "eslint": "^9.39.5",
+    "eslint-config-prettier": "^10.2.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.75.0"
+  }
+}

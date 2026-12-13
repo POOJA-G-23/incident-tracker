@@ -1,0 +1,31 @@
+schema: spec-driven
+skillsScope: project
+
+context: |
+  Project: incident-tracker, a MERN app (MongoDB, Express, React, Node) for logging and
+  triaging incidents. Built as a 72-hour take-home for Frigga Cloud; every component must be
+  explainable by the author.
+  Stack: TypeScript strict, npm workspaces (server/, client/), Express 5-style app factory,
+  Mongoose, Zod, pino, React 19 and Vite, Vitest, Supertest, React Testing Library, Playwright.
+  Server layers: domain (pure logic), application (use cases), infrastructure (db),
+  interface (http routes). No business logic in routes or components.
+  Conventions: Conventional Commits, one commit per task, branch feat/<change-id>, sentence case
+  in docs and UI copy, no spaces around em dashes, en dashes or slashes.
+  Testing: TDD (red, green, refactor). Tests mirror spec scenarios. Coverage floor 85% lines and
+  80% branches, enforced in CI. Run `make check` before claiming done.
+  Errors: consistent problem-details style JSON body, no stack traces to clients.
+  Out of scope for v1: authentication, multi-tenancy, real-time updates.
+
+rules:
+  proposal:
+    - Always state what is out of scope
+  tasks:
+    - Put each test task before its implementation task
+
+operations:
+  apply:
+    guidance:
+      - Show the failing test output before writing production code
+  archive:
+    guidance:
+      - Summarize the archive outcome before finishing
