@@ -186,29 +186,43 @@ The HTTP server can start when MongoDB is unavailable, but incident operations r
 
 The dashboard provides an overview of incident statistics and records. Users can search, filter, and manage incidents from a single interface.
 
+### New Incident Form
+
+![New Incident Form](screenshots/new-incident.png)
+
+The form allows users to create incidents by entering details such as title, description, severity, priority, category, and status.
+
 ## Development Workflow
 
 The project followed a specification-driven and test-driven development workflow using OpenSpec and Code0.
 
 ### AI-Assisted Development with Code0
 
-Code0 was used as an AI development assistant for planning, implementation, and testing. Development was organized into two approved tasks.
+Code0 was used as an AI development assistant for planning, implementation, and testing. The work was organized into two approved tasks with the following five development activities.
 
 **1. MongoDB Lifecycle and Readiness**
 
-- Implemented MongoDB connection management.
-- Added startup retry handling.
-- Implemented health and readiness probes.
-- Added graceful database connection shutdown.
+- Implemented MongoDB connection management, startup retry handling, health and readiness probes, and graceful shutdown.
 
-**2. Incident Management MVP**
+**2. Specification and Implementation Planning**
 
-- Updated the incident management specification.
-- Created failing backend CRUD and filtering tests.
-- Created failing React dashboard tests.
-- Implemented validated MongoDB CRUD operations and filtering.
-- Developed the React incident dashboard and forms.
-- Added search and filtering functionality.
+- Reviewed and updated the incident management specification.
+- Prepared the implementation plan before starting the MVP work.
+
+**3. Test-Driven Development**
+
+- Added failing backend tests for incident CRUD operations and filtering.
+- Added failing React dashboard tests to guide frontend implementation.
+
+**4. Backend Incident Management**
+
+- Implemented the MongoDB incident model and validated CRUD operations.
+- Added backend filtering functionality.
+
+**5. Frontend, Documentation, and Verification**
+
+- Developed the React incident dashboard and incident forms.
+- Added search, filters, and dashboard statistics.
 - Updated documentation and completed final checks.
 
 ### Verification and Testing
