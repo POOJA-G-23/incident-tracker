@@ -10,3 +10,6 @@ coverage/
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+# Code0 local task notes
+.code0/
